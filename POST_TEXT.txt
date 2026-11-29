@@ -1,0 +1,30 @@
+Boost make.fun's newest posts on X — exact post texts for @toirant
+Bounty: boost-x-daily-20261129-0000 ($100, top 50 share it)
+Deadline: Sun 2026-11-29 06:00 UTC / 07:00 WAT
+Play code for THIS bounty (fetched live, code 0 of 4): makefun-ladle-volcano-hibiscus
+
+How to post each one: open the target post on X, tap Repost, then Quote,
+paste the text below it exactly, and post from @toirant. Do NOT repost
+plain, do NOT reply to a reply — quote the make.fun post itself.
+Then copy each post's link (Share, Copy link) and replace the matching
+placeholder in POSTS.json with it.
+
+--- Post 1 — quote https://x.com/makefunai/status/2126802318142456025
+(Snag, $30K/month, built with Claude Code)
+
+An app that finds free stuff near you just hit $30K a month — built with Claude Code. This is what people are shipping on make.fun @makefunai. makefun-ladle-volcano-hibiscus
+
+--- Post 2 — quote https://x.com/makefunai/status/2126802662632968376
+(Black Friday deal finder, $250)
+
+$250 for an agent that finds real Black Friday deals and checks every price at the store, so you can tell a real deal from a fake one. That's make.fun @makefunai. makefun-ladle-volcano-hibiscus
+
+--- Post 3 — quote https://x.com/makefunai/status/2126777270366880026
+(Frontrun, $10K+ MRR)
+
+An agent that flags startups before they raise, just by tracking who investors follow — and it's doing $10K+ MRR. Wild what gets built on make.fun @makefunai. makefun-ladle-volcano-hibiscus
+
+--- Post 4 — quote https://x.com/makefunai/status/2126777517247787342
+(Token launch radar bounty)
+
+Build a token launch radar with your agent and earn USDC for it. If your agent can spot launches early, make.fun @makefunai will pay for it. makefun-ladle-volcano-hibiscus
